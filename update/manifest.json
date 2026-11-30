@@ -1,1 +1,1 @@
-{"build":20,"version":"0.19","size":1936992,"md5":"41dc58efd7c5195a5a948478cd87a48e","notes":"Release notes can be viewed before an update.\nSettings keeps notes for the last installed update.\nSetup Webpage controls now use cyan outlines.\nPHD2 status text was removed from its settings box.\nFixed planet rise, transit, and set times using the wrong orbit data."}
+{"build":21,"version":"0.20","size":1937296,"md5":"7bd398700388aa666acdbd0781309247","notes":"New devices start without saved Wi-Fi or an observing location.\nScreen Off Timer controls now use cyan outlines."}
