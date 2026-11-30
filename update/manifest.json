@@ -1,1 +1,1 @@
-{"build":19,"version":"0.18","size":1935184,"md5":"fd62672c59b56bf29e7ed3680955356d"}
+{"build":20,"version":"0.19","size":1936992,"md5":"41dc58efd7c5195a5a948478cd87a48e","notes":"Release notes can be viewed before an update.\nSettings keeps notes for the last installed update.\nSetup Webpage controls now use cyan outlines.\nPHD2 status text was removed from its settings box.\nFixed planet rise, transit, and set times using the wrong orbit data."}
