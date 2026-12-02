@@ -1,1 +1,1 @@
-{"build":23,"version":"0.22","size":1944672,"md5":"8f23bb590a98871da0d9984ffa92cf03","notes":"Settings now has one CHECK CHANGES button.\nOTA checks accept manifests without Content-Length and safely shorten long release notes."}
+{"build":24,"version":"0.23","size":1947264,"md5":"5ea26a9c967a5e8101d288eb7d68e53b","notes":"Satellite reads now yield safely while fetching LibreWXR metadata, avoiding watchdog resets; indexed-color tiles decode correctly.\nPHD2 client preference persists across reboot, and Wi-Fi disconnect reasons are logged."}
